@@ -4789,7 +4789,7 @@ sub testC()
         $DECL_SPEC int delete(int virtual, int* this);
         $DECL_SPEC int testCppKeywords4(int* param, int export);
         struct CppKeywords {
-            int bool: 8;
+            int abool: 8;
             //int*this;
         };
         #ifdef __cplusplus

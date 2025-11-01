@@ -722,9 +722,9 @@ sub preChange($$$)
         }
         if($Content=~s/(\s+)($RegExp_O)(\s*(\;|\:))/$1c99_$2$3/g)
         { # MATCH:
-          # int bool;
+          # int abool;
           # DO NOT MATCH:
-          # bool X;
+          # abool X;
           # return *this;
           # throw;
             $In::Desc{$LVer}{"CppMode"} = 1;
